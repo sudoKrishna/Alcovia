@@ -1,0 +1,4 @@
+node_modules/
+.state/
+actions_log.jsonl
+*.tsbuildinfo
